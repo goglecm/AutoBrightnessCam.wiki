@@ -14,7 +14,7 @@ The app uses **systemd**, so if you don't have **systemd**, you can write a scri
 
 - So far, the development is done on RHEL 7/Fedora 32. CI is also done on Ubuntu 16. Using other systems for development may (or may not) work. If they don't work, one needs to make them work.
 
-- **autotools** version 2.69 or above should be used (ideally).
+- **autotools** version 2.69 or above should be used (ideally). Also make sure to install `gcc`, `make`, `libtool`, `automake`. Any missing tools will make themselves known if you fail to build the app as described in the steps below.
 
 - Use `autogen.sh` and `clean.sh` to regenerate or clean up the autotools files (which create the `configure` script). This is needed if you change `configure.ac`.
 
