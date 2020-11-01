@@ -18,6 +18,8 @@ The app uses **systemd**, so if you don't have **systemd**, you can write a scri
 
 - Use `autogen.sh` and `clean.sh` to regenerate or clean up the autotools files (which creates the `configure` script). This is needed if you change `configure.ac`.
 
+- Optionally, use `vim_all_source.sh` to conveniently load all the sources in `vim` buffers. Feel free to create scripts for other editors (emacs, etc.).
+
 - Note that the `configure` script has a couple of flags, described in `configure.ac`. Read that file as it has some very useful options.
 
 - To enable logging, set the `#define ABC_LOGGING_ON 1` in the source (source/libs/inc/abc_logging....h). Or, even better, set the `--enable-debug` flag during `configure`. When the app (aubrca) is running, it will dump the logs in `log.log` in the directory it is run from. See the logging module header on how to change the logging location & the log file name. There are `#define`s for this.
@@ -38,7 +40,7 @@ We will install the app in the `install` directory. Any directory can be used. I
 
 `cd build`
 
-`../configure --prefix=../install --enable-debug`
+`../configure --prefix ../install --enable-debug`
 
 To enable logging, see previous points.
 
