@@ -87,7 +87,7 @@ See README on how to install it in the "default" location rather than `../instal
 
 - Each commit is submitted to Travis for CI. Append `[skip ci]` to the commit to skip running tests on commits to documentation.
 
-- All tests should be run before making any pull requests are made. This is done via `make check`. Also to make sure we can build on other Linux distros, use `make distcheck`. Feel free to use `make -j` when building or running tests.
+- All tests should be run before making any pull requests are made. This is done via `make check`. Also to make sure we can build on other Linux distros, use `make distcheck`. Feel free to use `make -j` when building or running tests. See `build/source/test-suite.log` for the run results and for any error messages if any tests failed.
 
 - If some tests fail, the executables for the different testsuites of tests are in the build directory under source/test_*. These can be run directly to narrow down on the failing tests. See the Makefile.am the check_PROGRAMS macro. It has all the different executables to run the testsuites.
 
