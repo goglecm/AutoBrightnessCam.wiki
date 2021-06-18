@@ -12,7 +12,7 @@ The app uses **systemd**, so if you don't have **systemd**, you can write a scri
 
 ## Notes
 
-- So far, the development is done on RHEL 7/Fedora 32/33. CI is also done on Ubuntu 16. Using other systems for development may (or may not) work. If they don't work, one needs to make them work.
+- So far, the development is done on RHEL 7/Fedora 32/33/34. CI is also done on Ubuntu 16. Using other systems for development may (or may not) work. If they don't work, one needs to make them work.
 
 - **autotools** version 2.69 or above should be used. Also make sure to install `gcc`, `make`, `libtool`, `automake`. Any missing tools will make themselves known if you fail to build the app as described in the steps below.
 
@@ -36,7 +36,7 @@ The above 2 commands should only be repeated if one changes `configure.ac`.
 
 `mkdir install`
 
-We will install the app in the `install` directory. Any directory can be used. If no prefix is used, `/` (root( is used and `sudo` may be required to install.
+We will install the app in the `install` directory. Any directory can be used. If no prefix is used, `/` (root) is used and `sudo` may be required to install.
 
 `cd build`
 
